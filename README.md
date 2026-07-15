@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Jahir Alom
-**A passionate Software Engineer(Purching) || Web Developer()Purching || Purching BCA **
+**A passionate Software Engineer(Purching) || Web Developer(Purching) || Purching BCA **
 
 Email Me 👉 ✉️ **jahiralom07@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
