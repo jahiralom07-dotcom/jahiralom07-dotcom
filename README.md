@@ -42,6 +42,9 @@ Email Me 👉 ✉️ **jahiralom07@gmail.com** For Collaboration/Projects or Any
 - API Development
 - Debugging
 
+<!-- profile Banner -->
+
+
 <!-- Snake Game Repo View -->
 
 <div align="center">
